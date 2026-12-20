@@ -9,7 +9,7 @@
   <a href="https://linkedin.com/in/tomas-alarconm"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:tomasalarcon609@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://instagram.com/tomasalarconm"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram"></a>
-  <a href="Portfolio-Technical-Report.pdf"><img src="https://img.shields.io/badge/Portfolio_report-PDF-1F3B57?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Portfolio report"></a>
+  <a href="https://tomasalarcon10.github.io/tomasalarcon10/Portfolio-Technical-Report.pdf"><img src="https://img.shields.io/badge/Portfolio_report-PDF-1F3B57?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Portfolio report"></a>
 </p>
 
 <p align="center">
@@ -136,33 +136,16 @@ My goal is to become a **business consultant who builds**: someone who takes a s
 
 ---
 
-## Featured projects
+## Portfolio
 
-Twelve projects that show the range of the portfolio. Every project has a full README with the business question, data, method, results, checks and limitations.
+95 projects in 12 areas, all completed. Each area is described first, followed by every project in it.
 
-| Project | What it answers | Stack |
-|---|---|---|
-| [colombian-equity-valuation](https://github.com/tomasalarcon10/colombian-equity-valuation) | Flagship: full valuation of Ecopetrol, ISA, Grupo Energía Bogotá and Bancolombia (Grupo Cibest): three statements, DCF (excess-return model for the bank), reverse DCF, comparables, scenarios and a thesis each. COP discount rates from the TES curve and Damodaran; the reverse DCF shows the market discounting all four 0.5-4.3 points below what the bond market justifies. Interactive app with live sliders | Python, JavaScript, Plotly |
-| [lbo-model](https://github.com/tomasalarcon10/lbo-model) | Full leveraged buyout model for my 85-company universe: sources and uses, debt schedule with cash sweep, IRR and MOIC, and a debt x exit multiple x holding period sensitivity cube, all as live Excel formulas; screens which companies a fund could actually buy (size vs the $55bn record, ownership, debt service) | Python, openpyxl, Excel, Plotly, JavaScript |
-| [banco-altiplano-digital-banking](https://github.com/tomasalarcon10/banco-altiplano-digital-banking) | Full-stack digital bank (app, virtual branch, back-office): accounts and pockets, Bre-B transfers, cards, loans, CDTs and funds, 16 business rules, PDF statements, audit log | Java, Spring Boot, Angular, TypeScript |
-| [implied-risk-neutral-density](https://github.com/tomasalarcon10/implied-risk-neutral-density) | The probabilities the options market assigns to SPY's future price, extracted from 12,610 real Cboe quotes with Breeden-Litzenberger and an SVI smile: a 20% fall is priced about 57 times more likely than Black-Scholes assumes | Python, NumPy, SciPy, Plotly |
-| [backtest-overfitting-detector](https://github.com/tomasalarcon10/backtest-overfitting-detector) | Is the best of 1,000 trading rules skill or luck? Deflated Sharpe Ratio and Probability of Backtest Overfitting on 69 years of the S&P 500: the in-sample winner (Sharpe 0.50) falls to -0.65 after 2000 | Python, NumPy, SciPy, Plotly |
-| [rl-derivatives-hedging](https://github.com/tomasalarcon10/rl-derivatives-hedging) | Hedging a short call with transaction costs: deep hedging, PPO and DQN from scratch in PyTorch against delta, Leland and Whalley-Wilmott on GBM and Heston; the CVaR-trained hedger cuts tail losses 7-10% vs delta | Python, PyTorch, NumPy, Plotly |
-| [credit-underwriter](https://github.com/tomasalarcon10/credit-underwriter) | Should we lend to this person? Decision, probability of default, risk grade and exact reasons from a glass-box gradient-boosted model on 1.3M Lending Club loans, checked against TreeSHAP; out-of-time AUC 0.661 and +3.1% per dollar vs -0.1% for a FICO cut-off | LightGBM, scikit-learn, JavaScript, Plotly |
-| [pitch-book-generator](https://github.com/tomasalarcon10/pitch-book-generator) | App that builds an investment-banking pitch book (PowerPoint + PDF) for any of my 85 companies in seconds: overview, football field, DCF sensitivity, trading comps, precedent deals and industry context from my valuation models, with LLM-written copy (Anthropic API) guarded so it never adds a number; live-formula Excel, interactive dashboard and demo video | Python, python-pptx, Anthropic API, Plotly, openpyxl, Excel, JavaScript |
-| [probabilistic-dcf](https://github.com/tomasalarcon10/probabilistic-dcf) | Apple DCF with a 10,000-run Monte Carlo: point estimate $138, 90% range $92-$212, 95% range $84-$231; the market price needs 32% yearly growth | Python, NumPy, Plotly, Excel, JavaScript |
-| [matching-engine](https://github.com/tomasalarcon10/matching-engine) | Stock exchange matching engine: price-time priority order book with limit and market orders, partial fills and cancels, WebSocket streaming, invariant tests, latency benchmark and a replay of 60,000 real Binance BTCUSDT trades | Python, WebSockets, JavaScript |
-| [meridian-partners-ib-platform](https://github.com/tomasalarcon10/meridian-partners-ib-platform) | Investment-banking deal platform: mandates, DCF and comps valuation, buyer funnel and a permissioned data room with access log and watermarks | Java, Spring Boot, Angular, TypeScript |
-| [prediction-market-mispricing-engine](https://github.com/tomasalarcon10/prediction-market-mispricing-engine) | Is there real arbitrage between Polymarket and Kalshi? Live order books of 13 NFL games walked level by level with each venue's fee formula: 0 of 78 ways to lock in $1 survive fees, plus multi-outcome baskets and Kelly sizing with leg risk | Python, NumPy, SciPy, Plotly |
+### Valuation and investment banking (12 projects)
 
----
-
-## Full portfolio
-
-95 projects in 12 areas, all completed. Click an area to expand it.
-
-<details>
-<summary><b>Valuation and investment banking</b> (12 projects)</summary>
+- Intrinsic and relative valuation of my 85-company universe: DCF with scenarios, reverse DCF, integrated three-statement models and comparable companies.
+- Deal work as a bank would do it: precedent transactions, merger accretion/dilution, IPO pricing, fairness opinions and equity research initiations.
+- Automated deliverables: one live-formula Excel workbook per company, PDF tear sheets and an AI-assisted pitch book generator.
+- Flagship: full valuation of Ecopetrol, ISA, Grupo Energía Bogotá and Bancolombia with COP discount rates from the TES curve.
 
 | Project | Description | Stack |
 |---|---|---|
@@ -179,10 +162,11 @@ Twelve projects that show the range of the portfolio. Every project has a full R
 | [pitch-book-generator](https://github.com/tomasalarcon10/pitch-book-generator) | App that builds an investment-banking pitch book (PowerPoint + PDF) for any of my 85 companies in seconds: overview, football field, DCF sensitivity, trading comps, precedent deals and industry context from my valuation models, with LLM-written copy (Anthropic API) guarded so it never adds a number; live-formula Excel, interactive dashboard and demo video | Python, python-pptx, Anthropic API, Plotly, openpyxl, Excel, JavaScript |
 | [colombian-equity-valuation](https://github.com/tomasalarcon10/colombian-equity-valuation) | Flagship: full valuation of Ecopetrol, ISA, Grupo Energía Bogotá and Bancolombia (Grupo Cibest): three statements, DCF (excess-return model for the bank), reverse DCF, comparables, scenarios and a thesis each. COP discount rates from the TES curve and Damodaran; the reverse DCF shows the market discounting all four 0.5-4.3 points below what the bond market justifies. Interactive app with live sliders | Python, JavaScript, Plotly |
 
-</details>
+### Private equity (8 projects)
 
-<details>
-<summary><b>Private equity</b> (8 projects)</summary>
+- The full buyout cycle: LBO model with cash sweep, IRR and MOIC, deal screening and add-on search, debt capacity and capital structure optimization (MILP).
+- Exit and value creation: exit multiples across 28 years of industry data and an exact EV bridge separating revenue growth, margins and multiple expansion.
+- Fund level: a simulated portfolio-company monitor and a study of all 484 CalPERS private equity funds against public markets.
 
 | Project | Description | Stack |
 |---|---|---|
@@ -195,10 +179,11 @@ Twelve projects that show the range of the portfolio. Every project has a full R
 | [portfolio-company-dashboard](https://github.com/tomasalarcon10/portfolio-company-dashboard) | Streamlit portfolio monitor for a simulated PE fund of eight Latin American companies valued at real Damodaran industry multiples: TVPI/DPI/IRR (XIRR), KPIs vs budget, covenant tests with RAG alerts and an equity value bridge; Power BI-ready star schema and live-formula Excel | Python, Streamlit, Plotly, openpyxl, Excel |
 | [pe-fund-performance](https://github.com/tomasalarcon10/pe-fund-performance) | Did CalPERS private equity beat the market? All 484 funds of its PE program (Mar 2026) by vintage: TVPI, DPI, RVPI, IRR, Kaplan-Schoar PME and direct alpha vs the S&P 500 TR and Russell 2000, on quarterly cash flows reconstructed (Takahashi-Alexander) to reproduce each fund's reported IRR; live-formula Excel per vintage and an interactive dashboard | Python, openpyxl, Excel, Plotly, JavaScript |
 
-</details>
+### Corporate finance, FP&A and consulting (7 projects)
 
-<details>
-<summary><b>Corporate finance, FP&A and consulting</b> (7 projects)</summary>
+- Operating diagnostics on real data: unit economics, cohorts and an exact revenue growth bridge for a UK online retailer.
+- Balance sheet health of the 85-company universe from SEC XBRL filings: working capital cycle, ratio benchmarking, interest rate and currency exposure.
+- A consulting case for an investment committee: should a Colombian bank build a digital lending business?
 
 | Project | Description | Stack |
 |---|---|---|
@@ -210,10 +195,12 @@ Twelve projects that show the range of the portfolio. Every project has a full R
 | [currency-exposure](https://github.com/tomasalarcon10/currency-exposure) | How much the dollar moves each company in my 85-company universe: revenue by currency from the geographic split in SEC 10-K/20-F XBRL (plus Fiscal.ai), costs where long-lived assets are, 22 currencies and the official Colombian TRM since 1991, eleven scenarios (five real episodes), the operating-profit effect in the reporting currency, and share-price betas to the dollar and the TRM; Excel per company and an interactive calculator | Python, lxml, openpyxl, Excel, Plotly, JavaScript, SEC XBRL |
 | [digital-lending-investment-case](https://github.com/tomasalarcon10/digital-lending-investment-case) | Consulting case for an investment committee: should a mid-size Colombian bank build an AI lending platform, buy a digital lender or partner first with an option to buy? Free cash flow to equity with regulatory capital, usury-capped pricing, cost of equity in pesos, three holdco-loan profiles with DSCR, VPN/TIR/TVR/VAE/B-C/payback, a three-state decision tree with a real option, a 10,000-run Monte Carlo (deterministic vs stochastic inflation), tornado, 3D chart, a 16-slide PDF deck, Excel with live formulas and a browser simulator | Python, NumPy, openpyxl, Excel, Plotly, JavaScript, Playwright |
 
-</details>
+### Markets, derivatives and quantitative finance (17 projects)
 
-<details>
-<summary><b>Markets, derivatives and quantitative finance</b> (17 projects)</summary>
+- Strategy research with honest validation: walk-forward momentum, macro sector rotation, event-driven backtests and overfitting tests (Deflated Sharpe, PBO).
+- Portfolio construction: Markowitz with estimation-error control, mean-CVaR optimization and factor attribution with Fama-French five factors.
+- Derivatives: option strategies, bonds and TES, implied volatility surfaces (SVI), risk-neutral densities, Monte Carlo Greeks with autodiff and American options by PDE.
+- Market microstructure and arbitrage: Hawkes order flow and prediction-market mispricing across Polymarket and Kalshi.
 
 | Project | Description | Stack |
 |---|---|---|
@@ -235,10 +222,11 @@ Twelve projects that show the range of the portfolio. Every project has a full R
 | [fama-french-attribution](https://github.com/tomasalarcon10/fama-french-attribution) | Skill or factor exposure? Ten well-known active funds regressed on the Fama-French five factors plus momentum (1995-2026), with Newey-West errors, a luck-vs-skill bootstrap and multiple-testing control | Python, statsmodels, Plotly, JavaScript |
 | [prediction-market-mispricing-engine](https://github.com/tomasalarcon10/prediction-market-mispricing-engine) | Is there real arbitrage between Polymarket and Kalshi? Live order books of 13 NFL games walked level by level with each venue's fee formula: 0 of 78 ways to lock in $1 survive fees, plus multi-outcome baskets and Kelly sizing with leg risk | Python, NumPy, SciPy, Plotly |
 
-</details>
+### Risk management (5 projects)
 
-<details>
-<summary><b>Risk management</b> (5 projects)</summary>
+- Tail risk and VaR: Hill tail indices and VaR backtests on 17 world indices.
+- Portfolio risk decomposition (Euler, expected shortfall), hedges and rebalancing.
+- Scenario and dependence risk: macro stress tests for Colombian portfolios, crisis copulas and market regimes with hidden Markov models.
 
 | Project | Description | Stack |
 |---|---|---|
@@ -248,10 +236,11 @@ Twelve projects that show the range of the portfolio. Every project has a full R
 | [crisis-copulas](https://github.com/tomasalarcon10/crisis-copulas) | Does diversification disappear in crises? Rank correlation, tail dependence and five copula families for nine stocks, calm vs crisis days (2003-2026), and joint crashes vs Gaussian and Student-t copulas | Python, SciPy, Plotly, JavaScript |
 | [market-regimes-hmm](https://github.com/tomasalarcon10/market-regimes-hmm) | Bull, bear or crisis? Walk-forward Gaussian HMM vs k-means and Wasserstein k-means on the S&P 500 (2010-2026), regime-switching strategy vs buy and hold | Python, hmmlearn, scikit-learn, Plotly, JavaScript |
 
-</details>
+### Colombia: real estate, rates and personal finance (5 projects)
 
-<details>
-<summary><b>Colombia: real estate, rates and personal finance</b> (5 projects)</summary>
+- The Colombian TES yield curve since 2003 with Nelson-Siegel fits and what it anticipates.
+- Real estate decisions in Bogotá: project finance for an apartment building and buy vs rent under Monte Carlo.
+- Household finance: true cost of a mortgage in pesos vs UVR and the credit card that pays the most rewards.
 
 | Project | Description | Stack |
 |---|---|---|
@@ -261,10 +250,11 @@ Twelve projects that show the range of the portfolio. Every project has a full R
 | [mortgage-simulator](https://github.com/tomasalarcon10/mortgage-simulator) | What a Colombian mortgage really costs in pesos vs UVR, nine lenders' October 2026 rates, a 5,000-path inflation Monte Carlo and the savings from extra payments, with an interactive simulator and amortization table | Python, NumPy, pandas, Plotly |
 | [credit-card-rewards-optimizer](https://github.com/tomasalarcon10/credit-card-rewards-optimizer) | Which of the 24 credit cards in my bank spreadsheets pays me the most? Every card valued in pesos (points times point value minus cuota de manejo after waivers), a two-card wallet optimizer and a 20,000-household Monte Carlo over uncertain point values, with an interactive calculator | Python, NumPy, pandas, Plotly |
 
-</details>
+### AI and machine learning applied to finance (9 projects)
 
-<details>
-<summary><b>AI and machine learning applied to finance</b> (9 projects)</summary>
+- LLM and NLP tools for analysts: investment memo generator, financial statement analyzer, natural-language M&A screener and earnings call tone analysis.
+- Credit decisions with explainable machine learning: probability of default, risk grade and the reasons behind each decision.
+- Deep learning and reinforcement learning: volatility surface forecasting, deep hedging with PPO and DQN, and return prediction tested against simple baselines.
 
 | Project | Description | Stack |
 |---|---|---|
@@ -278,10 +268,10 @@ Twelve projects that show the range of the portfolio. Every project has a full R
 | [stock-return-predictor](https://github.com/tomasalarcon10/stock-return-predictor) | Can technical features predict tomorrow's return? Logistic regression, random forest and LSTM in a walk-forward test on 12 assets (2015-2026), with strategies judged by block bootstrap and a shuffled-signal null: no model beats "always up" or buy-and-hold | Python, scikit-learn, PyTorch, Plotly |
 | [santander-transaction-prediction](https://github.com/tomasalarcon10/santander-transaction-prediction) | Banking-style prediction of customer transactions with 200 features and an imbalanced target; five models compared | Python, XGBoost, LightGBM |
 
-</details>
+### Financial infrastructure and fintech systems (4 projects)
 
-<details>
-<summary><b>Financial infrastructure and fintech systems</b> (4 projects)</summary>
+- The systems behind markets and banks: a price-time priority matching engine and a double-entry ledger API with reconciliation.
+- Financial crime: a real-time card fraud monitor over WebSockets and an anti-money-laundering case manager on a Neo4j graph.
 
 | Project | Description | Stack |
 |---|---|---|
@@ -290,10 +280,11 @@ Twelve projects that show the range of the portfolio. Every project has a full R
 | [fraud-monitor](https://github.com/tomasalarcon10/fraud-monitor) | Real-time card fraud monitor: one-pass streaming rules (velocity, impossible travel, unusual amount, shared device) plus a learned score over 854,750 Sparkov payments; live WebSocket dashboard with alerts and card-device links | Python, scikit-learn, WebSockets, JavaScript |
 | [aml-case-manager](https://github.com/tomasalarcon10/aml-case-manager) | Anti-money-laundering case manager: Neo4j Cypher rules for cycles, fan-in/fan-out and rapid chains over 170,512 synthetic COP transfers, linked into a scored case queue with an investigator workflow and audit trail | Python, Neo4j, Cypher, JavaScript |
 
-</details>
+### Probability and statistics for finance (13 projects)
 
-<details>
-<summary><b>Probability and statistics for finance</b> (13 projects)</summary>
+- Probability models for business problems: Bayes for fraud, combinatorics for portfolios, Poisson for operational risk and the CLT for credit portfolios.
+- Inference: maximum likelihood and chi-square calibration, t-tests on fund alpha, heavy-tail VaR audits and FX hedging with conditional probabilities.
+- Regression and forecasting: Monte Carlo DCF, multifactor cost of capital, pairs trading, logit vs gradient boosting for credit scoring and GARCH vs Lasso volatility forecasts.
 
 | Project | Description | Stack |
 |---|---|---|
@@ -311,10 +302,11 @@ Twelve projects that show the range of the portfolio. Every project has a full R
 | [credit-scoring-logit-vs-gbm](https://github.com/tomasalarcon10/credit-scoring-logit-vs-gbm) | Logistic regression vs gradient boosting on 150,000 borrowers: ROC-AUC with DeLong test, Brier and calibration, Hosmer-Lemeshow and the profit-optimal cut-off; Spanish Excel rebuild | Python, scikit-learn, statsmodels, Excel, JavaScript |
 | [volatility-targeting-garch-lasso](https://github.com/tomasalarcon10/volatility-targeting-garch-lasso) | Out-of-sample S&P 500 volatility forecasts (GARCH-t, HAR, Ridge, Lasso) with QLIKE and Diebold-Mariano tests, plus a volatility-targeting strategy and stress episodes; Spanish Excel rebuild with GARCH by maximum likelihood | Python, arch, scikit-learn, Excel, JavaScript |
 
-</details>
+### Full-stack enterprise software (6 projects)
 
-<details>
-<summary><b>Full-stack enterprise software</b> (6 projects)</summary>
+- Industry-grade platforms built with Spring Boot 3, Angular 20, PostgreSQL/H2 and a layered architecture: a digital bank, SME credit origination, an investment-banking deal platform and corporate treasury/FP&A.
+- Each one has business rules, audit log, PDF documents, JUnit and API tests, Vitest and Playwright end-to-end tests, CI on GitHub Actions and Scrum releases.
+- Earlier object-oriented systems in Java: an event ticketing marketplace and a casino simulator.
 
 | Project | Description | Stack |
 |---|---|---|
@@ -325,10 +317,10 @@ Twelve projects that show the range of the portfolio. Every project has a full R
 | [boletamaster-ticketing-system](https://github.com/tomasalarcon10/boletamaster-ticketing-system) | Event ticketing and resale platform with three roles, marketplace, financial reports and QR tickets | Java, Swing |
 | [java-casino-simulator](https://github.com/tomasalarcon10/java-casino-simulator) | Blackjack, roulette and slots with accounts, house bankroll and persistent jackpot | Java |
 
-</details>
+### Data analytics and business intelligence (4 projects)
 
-<details>
-<summary><b>Data analytics and business intelligence</b> (4 projects)</summary>
+- SQL-first analytics on real business datasets: customer lifetime value and segmentation, employee attrition drivers and e-commerce market concentration.
+- Data storytelling: two thousand years of world GDP in one interactive atlas.
 
 | Project | Description | Stack |
 |---|---|---|
@@ -337,10 +329,10 @@ Twelve projects that show the range of the portfolio. Every project has a full R
 | [olist-customer-geo-analytics](https://github.com/tomasalarcon10/olist-customer-geo-analytics) | Market concentration of 99,441 e-commerce customers across Brazil | SQL, Python |
 | [world-gdp-polar-atlas](https://github.com/tomasalarcon10/world-gdp-polar-atlas) | Two thousand years of GDP data in one polar chart, 3D regional growth surface, crisis bands and an animated ranking race | Python, Plotly, Matplotlib |
 
-</details>
+### Machine learning, algorithms and databases (5 projects)
 
-<details>
-<summary><b>Machine learning, algorithms and databases</b> (5 projects)</summary>
+- Machine learning implemented from scratch in NumPy and benchmarked against scikit-learn, plus a medical classification case.
+- Search and data engineering: TF-IDF, BM25 and semantic embeddings on MongoDB, a hybrid Oracle + MongoDB system and graph algorithms for delivery routes.
 
 | Project | Description | Stack |
 |---|---|---|
@@ -349,8 +341,6 @@ Twelve projects that show the range of the portfolio. Every project has a full R
 | [mongodb-nlp-search-engine](https://github.com/tomasalarcon10/mongodb-nlp-search-engine) | Product search comparing TF-IDF, BM25 and semantic sentence embeddings | Node.js, MongoDB, TensorFlow.js |
 | [dann-alpes-database-system](https://github.com/tomasalarcon10/dann-alpes-database-system) | Hybrid hotel system: Oracle for master data, MongoDB for reviews, with workload-driven modeling | Oracle, APEX, MongoDB |
 | [delivery-routes-graph-algorithms](https://github.com/tomasalarcon10/delivery-routes-graph-algorithms) | Delivery network analysis with DFS, BFS, Dijkstra and Prim on hand-built data structures | Python |
-
-</details>
 
 ---
 
@@ -380,4 +370,4 @@ Every repository follows the same contract:
 
 ## Annex: portfolio technical report
 
-A slide-format technical report covering every project in detail (problem, method, key results, stack, quality checks and limitations), plus the portfolio's architecture, standards and statistics: **[Portfolio-Technical-Report.pdf](Portfolio-Technical-Report.pdf)**.
+A slide-format technical report covering every project in detail (problem, method, key results, stack, quality checks and limitations), plus the portfolio's architecture, standards and statistics: **[open the report](https://tomasalarcon10.github.io/tomasalarcon10/Portfolio-Technical-Report.pdf)**.
